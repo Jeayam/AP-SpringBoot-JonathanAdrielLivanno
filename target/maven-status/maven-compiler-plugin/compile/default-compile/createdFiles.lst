@@ -1,0 +1,4 @@
+com\portfolio\app\model\Profile.class
+com\portfolio\app\model\Profile$Project.class
+com\portfolio\app\controller\PortfolioController.class
+com\portfolio\app\PortfolioApplication.class
